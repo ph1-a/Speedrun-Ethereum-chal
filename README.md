@@ -11,6 +11,10 @@ Bài cá nhân Lab 03, môn Blockchain. Mỗi thư mục là một project [Scaf
 | 4 | [DEX](challenge-4-dex) | [`DEX.sol`](challenge-4-dex/packages/hardhat/contracts/DEX.sol) | 12 |
 | 5 | [Oracles](challenge-5-oracles) | [`WhitelistOracle.sol`](challenge-5-oracles/packages/hardhat/contracts/00_Whitelist/WhitelistOracle.sol), [`StakingOracle.sol`](challenge-5-oracles/packages/hardhat/contracts/01_Staking/StakingOracle.sol), [`OptimisticOracle.sol`](challenge-5-oracles/packages/hardhat/contracts/02_Optimistic/OptimisticOracle.sol) | 81 |
 
+## Phần mở rộng: DEXPlus (bài nhóm, tùy chọn)
+
+[`challenge-4-dex-extension`](challenge-4-dex-extension) chứa DEXPlus, bản mở rộng của challenge 4, và các thí nghiệm trong báo cáo. Challenge 4 không phụ thuộc vào thư mục này. Cách cài đặt nằm trong README của thư mục.
+
 ## Chạy thử
 
 Cần Node.js 22.13 trở lên, Yarn và Git.
